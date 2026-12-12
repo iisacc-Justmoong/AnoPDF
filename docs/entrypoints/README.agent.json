@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "README.md",
-    "sha256": "8a785f5ae14538252705965fa9ccf21bec62fbe8f74b650bdc1c83163d55a230",
-    "bytes": 5846,
-    "line_count": 104,
+    "sha256": "ebcc8274f6ffd3d2372a4cdb41a56c3d1f080d464885317d18549a50fa96e8d6",
+    "bytes": 5939,
+    "line_count": 105,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -619,28 +619,28 @@
       "id": "b000063",
       "kind": "paragraph",
       "start_line": 95,
-      "end_line": 95,
-      "raw": "Desktop configuration tests locate `AnoPDF.sln` from the test output directory, so repository-relative source checks also work with project-specific output folders under `build/`.\n"
+      "end_line": 96,
+      "raw": "Desktop configuration tests locate `AnoPDF.sln` from the test output directory, so repository-relative source checks also work with project-specific output folders under `build/`.\nThe source-layout check accepts both LF and CRLF checkout line endings on macOS and Windows.\n"
     },
     {
       "id": "b000064",
       "kind": "blank",
-      "start_line": 96,
-      "end_line": 96,
+      "start_line": 97,
+      "end_line": 97,
       "raw": "\n"
     },
     {
       "id": "b000065",
       "kind": "html",
-      "start_line": 97,
-      "end_line": 97,
+      "start_line": 98,
+      "end_line": 98,
       "raw": "<!-- workspace-docs:readme:start -->\n"
     },
     {
       "id": "b000066",
       "kind": "heading",
-      "start_line": 98,
-      "end_line": 98,
+      "start_line": 99,
+      "end_line": 99,
       "raw": "## Documentation entry points\n",
       "level": 2,
       "title": "Documentation entry points"
@@ -648,15 +648,15 @@
     {
       "id": "b000067",
       "kind": "blank",
-      "start_line": 99,
-      "end_line": 99,
+      "start_line": 100,
+      "end_line": 100,
       "raw": "\n"
     },
     {
       "id": "b000068",
       "kind": "list",
-      "start_line": 100,
-      "end_line": 103,
+      "start_line": 101,
+      "end_line": 104,
       "raw": "- Human overview: this English `README.md`.\n- Agent instructions: [AGENT.md](AGENT.md).\n- Human documentation: [documentation index](docs/README.md).\n- Structured agent documentation: [agent index](docs/agent-index.json).\n",
       "items": [
         {
@@ -684,8 +684,8 @@
     {
       "id": "b000069",
       "kind": "html",
-      "start_line": 104,
-      "end_line": 104,
+      "start_line": 105,
+      "end_line": 105,
       "raw": "<!-- workspace-docs:readme:end -->\n"
     }
   ],
@@ -760,7 +760,7 @@
       "level": 2,
       "title": "Documentation entry points",
       "anchor": "documentation-entry-points",
-      "start_line": 98
+      "start_line": 99
     }
   ],
   "indexes": {
@@ -820,21 +820,21 @@
         "label": "AGENT.md",
         "target": "AGENT.md",
         "kind": "relative",
-        "line": 101
+        "line": 102
       },
       {
         "block_id": "b000068",
         "label": "documentation index",
         "target": "docs/README.md",
         "kind": "relative",
-        "line": 102
+        "line": 103
       },
       {
         "block_id": "b000068",
         "label": "agent index",
         "target": "docs/agent-index.json",
         "kind": "relative",
-        "line": 103
+        "line": 104
       }
     ],
     "tables": []

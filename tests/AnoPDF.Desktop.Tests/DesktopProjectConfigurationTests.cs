@@ -106,7 +106,8 @@ public sealed class DesktopProjectConfigurationTests
     [Fact]
     public void Desktop_window_places_one_annotation_layer_over_each_rendered_pdf_page()
     {
-        var code = File.ReadAllText(GetRepositoryPath("src/AnoPDF.Desktop", "MainWindow.axaml.cs"));
+        var code = File.ReadAllText(GetRepositoryPath("src/AnoPDF.Desktop", "MainWindow.axaml.cs"))
+            .Replace("\r\n", "\n", StringComparison.Ordinal);
 
         Assert.Contains("new PdfAnnotationLayerCanvas", code, StringComparison.Ordinal);
         Assert.Contains("new PdfAnnotationLayer()", code, StringComparison.Ordinal);
